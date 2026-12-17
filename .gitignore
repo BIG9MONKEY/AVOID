@@ -1,0 +1,25 @@
+# Prepared datasets in data/ are included; model weights and generated artifacts are excluded.
+models/
+checkpoints/
+outputs/
+cache/
+.cache/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.zip
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+*.log

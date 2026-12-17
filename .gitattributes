@@ -1,0 +1,2 @@
+# Preserve dataset bytes so catalog and neighbor-table hashes survive checkout.
+data/** -text whitespace=cr-at-eol
